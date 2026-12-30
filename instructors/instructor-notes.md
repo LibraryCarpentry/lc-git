@@ -38,7 +38,7 @@ working in teams or not, because it is
 
 - When using an outdated version of Windows OpenSSH, learners cannot set up the SSH connection to GitHub.
 
-  - Try updating their version of OpenSSH version.
+  - Try updating their version of OpenSSH.
 
 ## Making a handout
 

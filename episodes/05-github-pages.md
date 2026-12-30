@@ -71,7 +71,7 @@ If you want to explore further after the lesson, see the [GitHub Pages documenta
 ### View your site
 
 If we now visit `https://some-librarian.github.io/hello-world/`,
-we should see the contents of the index.md file that created earlier.
+we should see the contents of the index.md file that we created earlier.
 Usually it's available instantly, but it can take a few seconds and in the worst case a few minutes if GitHub are very busy.
 
 :::::::::::::::::::::::::::::::::::::::: challenge
@@ -80,10 +80,11 @@ Usually it's available instantly, but it can take a few seconds and in the worst
 
 To practice using Git, GitHub pages and Markdown we can contribute to a GitHub pages site.
 Pair up in groups of two (or more if needed) and do the exercises below together.
+(If you are working through this lesson on your own, see the "Practicing without a partner" callout below.)
 
 1. Go to [https://github.com/some-librarian/hello-world](https://github.com/some-librarian/hello-world), where "some-librarian" is the username of your exercise partner.
 
-2. Click on "Fork" in the upper right part of the screen to create a copy of the repository on your account. Once you have a fork > of your partner's repository, you can edit the files in your own fork directly.
+2. Click on "Fork" in the upper right part of the screen to create a copy of the repository on your account. Once you have a fork of your partner's repository, you can edit the files in your own fork directly.
 
     ![](fig/github-fork-button.png){alt="GitHub fork button"}
 
@@ -91,13 +92,13 @@ Pair up in groups of two (or more if needed) and do the exercises below together
   
     ![](fig/github-edit-pencil.png){alt="GitHub edit pencil"}
 
-4. Now is good chance to try some Markdown syntax.
+4. Now is a good chance to try some Markdown syntax.
   Try some of the examples at [Mastering Markdown][].
   You can preview how it will look before you commit changes.
 
 5. Once you are ready to commit, enter a short commit message,
   select "Create a new branch for this commit and start a pull request"
-  and press "Propose changes" to avoid commiting directly to the main branch.
+  and press "Propose changes" to avoid committing directly to the main branch.
   
     ![](fig/github-commit-pr.png){alt="Commit and create pull request"}
 
@@ -112,7 +113,7 @@ Pair up in groups of two (or more if needed) and do the exercises below together
 This whole process of making a fork and a pull request might seem a bit cumbersome.
 Try to think of why it was needed? And why it's called "pull request"?
 
-[Mastering Markdown]: https://guides.github.com/features/mastering-markdown/
+[Mastering Markdown]: https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
 
 :::::::::::::::  solution
 
@@ -130,6 +131,35 @@ group of people who plan to collaborate closely, on the other hand,
 it's more practical to grant everyone access to commit directly instead.
 
 :::::::::::::::::::::::::
+
+::::::::::::::::::::::::::::::::::::::::::::::::::
+
+:::::::::::::::::::::::::::::::::::::::::  callout
+
+## Practicing without a partner
+
+If you are following this lesson on your own---or if there is an odd number of learners in a workshop---you cannot fork your own repository on GitHub, because you already own it. However, you can still practice the branch, pull request, review, and merge workflow in your own `hello-world` repository:
+
+1. Open your own `hello-world` repository on GitHub and click `index.md`, then click the edit pencil icon.
+2. Make a small Markdown edit (try an example from [Mastering Markdown][]).
+3. Enter a short commit message, select **"Create a new branch for this commit and start a pull request"**, and click **"Propose changes"**.
+4. On the next screen, add a short description and click **"Create pull request"**.
+5. Inspect your proposed changes under the **"Files changed"** tab, then return to the **"Conversation"** tab and click **"Merge pull request"** to bring the branch into `main`.
+
+After a short pause, refresh `https://<your-username>.github.io/hello-world/` to verify that your merged change appears on your GitHub Pages site.
+
+::::::::::::::::::::::::::::::::::::::::::::::::::
+
+:::::::::::::::::::::::::::::::::::::::: instructor
+
+## Teaching options for the pull request challenge
+
+In a workshop setting, there are several practical ways to run the pull request exercise depending on group size and remaining time:
+
+- **Pair learners** so each participant forks and submits a pull request to their partner's `hello-world` repository, as written in the challenge.
+- **Use a shared instructor repository**: invite all learners to fork a single `hello-world` repository owned by the instructor and open pull requests against it. Merging several pull requests that edit the same file is also a useful way to demonstrate how merge conflicts arise and how they are resolved.
+- **Demonstrate live with a helper**: if time is short, have a helper submit a pull request to the instructor's repository while the instructor walks through reviewing and merging it on screen.
+- **Solo learners**: direct self-paced or unpaired learners to the "Practicing without a partner" callout above so they can still experience branching, pull requests, and merging on their own repository.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::
 
